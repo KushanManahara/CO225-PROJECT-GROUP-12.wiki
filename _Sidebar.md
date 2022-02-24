@@ -6,6 +6,6 @@
 * [[Identifying motivation and objectives]]
 
 # Solution Architecture
-*[[User Control Flow]]
-*[[Admin Control Flow]]
-*[[Data Storing]]
+* [[User Control Flow]]
+* [[Admin Control Flow]]
+* [[Data Storing]]
