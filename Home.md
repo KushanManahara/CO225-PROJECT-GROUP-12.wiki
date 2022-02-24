@@ -1,1 +1,2 @@
-This is the wiki documentation for an android application which contains a cryptocurrency auction management system. This app is developed by group no.12.
+This is a project on cryptocurrency auction management system.
+In this android application, the administrators can start, schedule and finish auctions as their preferences. Users can join existing auctions or start their own auction for a cryptocurrency which is not in an existing auctions. 
