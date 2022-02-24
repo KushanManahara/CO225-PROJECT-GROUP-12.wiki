@@ -12,3 +12,6 @@
 
 # Technology Stack
 * [[Identification of Technologies]]
+
+# Expected  Extensions
+* [[Extensions]]
