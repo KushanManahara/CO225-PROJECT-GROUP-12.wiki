@@ -9,3 +9,6 @@
 * [[User Control Flow]]
 * [[Admin Control Flow]]
 * [[Data Storing]]
+
+# Technology Stack
+* [[Identification of Technologies]]
