@@ -1,0 +1,1 @@
+This is a project on cryptocurrency auction management system. In this android application, the administrators can start, schedule and finish auctions as their preferences. Users can join existing auctions or start their own auction for a cryptocurrency which is not in an existing auctions.
