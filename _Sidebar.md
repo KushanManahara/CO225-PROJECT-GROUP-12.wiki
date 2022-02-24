@@ -1,6 +1,7 @@
 # Home
-* [[link]][Technical documentation][techdocs]
-* [User manual][usermanual]
+* [[link]]
+
 # Application Content
+* [[Identifying problem domain]]
 # User
 # Admin
