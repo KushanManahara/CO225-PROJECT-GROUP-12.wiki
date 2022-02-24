@@ -1,0 +1,1 @@
+This is the wiki documentation for an android application which contains a cryptocurrency auction management system. This app is developed by group no.12.
