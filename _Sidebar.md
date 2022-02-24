@@ -3,5 +3,4 @@
 
 # Application Content
 * [[Identifying problem domain]]
-# User
-# Admin
+* [[Identifying motivation and objectives]]
