@@ -1,4 +1,3 @@
-Identifying motivation and objectives
 * Selling and buying cryptocurrencies via an reliable platform.
 * High security.
 * Automatically initialize the initial price according to current market value.
