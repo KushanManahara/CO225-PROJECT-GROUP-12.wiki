@@ -12,3 +12,5 @@
 
 **App integration tools**
 * Real-time, socket-based data capabilities
+* API for extract current crypto price
+
